@@ -1,0 +1,8 @@
+services:
+  php:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    # # 🔥 Uncomment for debugging
+    # environment:
+    #   LOG_LEVEL_OUTPUT: "debug"
